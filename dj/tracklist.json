@@ -1,0 +1,1010 @@
+{
+ "total": 7281.0,
+ "tracks": [
+  {
+   "no": 1,
+   "start": 0.0,
+   "genre": "house",
+   "bpm": 124.0,
+   "key": "Cm",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "deepneck",
+    "lektroc",
+    "horny"
+   ],
+   "hats": [
+    "clapse",
+    "tulip"
+   ],
+   "perc": [
+    "congfun"
+   ]
+  },
+  {
+   "no": 2,
+   "start": 160.5,
+   "genre": "house",
+   "bpm": 124.5,
+   "key": "Dm",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "lektroc",
+    "glidus",
+    "dribe"
+   ],
+   "hats": [
+    "savant"
+   ],
+   "perc": [
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 3,
+   "start": 316.7,
+   "genre": "house",
+   "bpm": 124.5,
+   "key": "A#m",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "horny",
+    "deepneck",
+    "glidus"
+   ],
+   "hats": [
+    "motora",
+    "u_st4"
+   ],
+   "perc": [
+    "bongo",
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 4,
+   "start": 476.7,
+   "genre": "house",
+   "bpm": 127.0,
+   "key": "Em",
+   "drum": "kick",
+   "bass": "deepneck",
+   "harm": [
+    "tribaz",
+    "moody",
+    "dribe"
+   ],
+   "hats": [
+    "motora"
+   ],
+   "perc": [
+    "teknoroll",
+    "congfun"
+   ]
+  },
+  {
+   "no": 5,
+   "start": 645.2,
+   "genre": "house",
+   "bpm": 129.0,
+   "key": "Bm",
+   "drum": "kick",
+   "bass": "veros",
+   "harm": [
+    "tribaz",
+    "glidus",
+    "moody"
+   ],
+   "hats": [
+    "motora",
+    "u_st1"
+   ],
+   "perc": [
+    "bongo",
+    "congfun"
+   ]
+  },
+  {
+   "no": 6,
+   "start": 792.4,
+   "genre": "ukg",
+   "bpm": 130.5,
+   "key": "Bm",
+   "drum": "u_sl1",
+   "bass": "tribaz",
+   "harm": [
+    "glidus",
+    "moody",
+    "u_kms"
+   ],
+   "hats": [
+    "u_st7",
+    "u_st2"
+   ],
+   "perc": [
+    "u_brush"
+   ]
+  },
+  {
+   "no": 7,
+   "start": 936.0,
+   "genre": "ukg",
+   "bpm": 132.5,
+   "key": "Dm",
+   "drum": "u_sl2",
+   "bass": "u_bwob",
+   "harm": [
+    "u_pad",
+    "glidus",
+    "u_mel"
+   ],
+   "hats": [
+    "u_st7",
+    "u_st5"
+   ],
+   "perc": [
+    "u_add",
+    "u_buka"
+   ]
+  },
+  {
+   "no": 8,
+   "start": 1083.0,
+   "genre": "ukg",
+   "bpm": 135.0,
+   "key": "Em",
+   "drum": "u_mixdr",
+   "bass": "u_bwob",
+   "harm": [
+    "u_mel",
+    "horny",
+    "u_kms"
+   ],
+   "hats": [
+    "u_mixtop",
+    "u_stcr"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 9,
+   "start": 1234.4,
+   "genre": "ukg",
+   "bpm": 137.0,
+   "key": "Gm",
+   "drum": "u_sl3",
+   "bass": "u_bsyn",
+   "harm": [
+    "dribe",
+    "u_mel",
+    "u_kms"
+   ],
+   "hats": [
+    "u_st1",
+    "u_st5"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 10,
+   "start": 1385.2,
+   "genre": "ukg",
+   "bpm": 138.5,
+   "key": "C#m",
+   "drum": "u_sl3",
+   "bass": "u_bwob",
+   "harm": [
+    "dribe",
+    "u_mel",
+    "u_kms"
+   ],
+   "hats": [
+    "u_st1",
+    "u_st5"
+   ],
+   "perc": [
+    "u_brush",
+    "u_add"
+   ]
+  },
+  {
+   "no": 11,
+   "start": 1522.3,
+   "genre": "ukg",
+   "bpm": 139.5,
+   "key": "Fm",
+   "drum": "u_sl1",
+   "bass": "u_bwob",
+   "harm": [
+    "u_pad",
+    "moody",
+    "horny"
+   ],
+   "hats": [
+    "u_st1",
+    "u_add"
+   ],
+   "perc": [
+    "u_add"
+   ]
+  },
+  {
+   "no": 12,
+   "start": 1660.0,
+   "genre": "ukg",
+   "bpm": 140.0,
+   "key": "Bm",
+   "drum": "u_sl3",
+   "bass": "u_bsyn",
+   "harm": [
+    "moody",
+    "u_pad",
+    "horny"
+   ],
+   "hats": [
+    "u_stcr",
+    "u_st2"
+   ],
+   "perc": [
+    "u_add",
+    "u_buka"
+   ]
+  },
+  {
+   "no": 13,
+   "start": 1793.8,
+   "genre": "ukg",
+   "bpm": 139.5,
+   "key": "Em",
+   "drum": "u_sl4",
+   "bass": "u_bwob",
+   "harm": [
+    "dribe",
+    "u_kms",
+    "glidus"
+   ],
+   "hats": [
+    "u_st4",
+    "u_st1"
+   ],
+   "perc": [
+    "u_buka",
+    "u_brush"
+   ]
+  },
+  {
+   "no": 14,
+   "start": 1940.0,
+   "genre": "ukg",
+   "bpm": 139.0,
+   "key": "Dm",
+   "drum": "u_sl4",
+   "bass": "u_bwob",
+   "harm": [
+    "glidus",
+    "u_mel",
+    "u_kms"
+   ],
+   "hats": [
+    "u_brush",
+    "u_st3"
+   ],
+   "perc": [
+    "u_brush",
+    "u_add"
+   ]
+  },
+  {
+   "no": 15,
+   "start": 2091.9,
+   "genre": "ukg",
+   "bpm": 137.0,
+   "key": "Fm",
+   "drum": "u_sl2",
+   "bass": "u_bwob",
+   "harm": [
+    "dribe",
+    "glidus",
+    "u_pad"
+   ],
+   "hats": [
+    "u_mixtop",
+    "u_brush"
+   ],
+   "perc": [
+    "u_brush"
+   ]
+  },
+  {
+   "no": 16,
+   "start": 2242.3,
+   "genre": "ukg",
+   "bpm": 135.5,
+   "key": "Dm",
+   "drum": "u_sl1",
+   "bass": "u_bwob",
+   "harm": [
+    "u_pad",
+    "dribe",
+    "u_mel"
+   ],
+   "hats": [
+    "u_st7",
+    "u_st5"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 17,
+   "start": 2392.7,
+   "genre": "ukg",
+   "bpm": 133.5,
+   "key": "C#m",
+   "drum": "u_sl1",
+   "bass": "deepneck",
+   "harm": [
+    "u_mel",
+    "moody",
+    "glidus"
+   ],
+   "hats": [
+    "u_st5",
+    "u_st1"
+   ],
+   "perc": [
+    "u_brush"
+   ]
+  },
+  {
+   "no": 18,
+   "start": 2536.3,
+   "genre": "ukg",
+   "bpm": 131.5,
+   "key": "A#m",
+   "drum": "u_sl4",
+   "bass": "tribaz",
+   "harm": [
+    "dribe",
+    "u_kms",
+    "horny"
+   ],
+   "hats": [
+    "u_st4",
+    "u_st7"
+   ],
+   "perc": [
+    "u_add",
+    "u_buka"
+   ]
+  },
+  {
+   "no": 19,
+   "start": 2685.7,
+   "genre": "house",
+   "bpm": 129.0,
+   "key": "Cm",
+   "drum": "kick",
+   "bass": "veros",
+   "harm": [
+    "moody",
+    "deepneck",
+    "lektroc"
+   ],
+   "hats": [
+    "motora",
+    "tulip"
+   ],
+   "perc": [
+    "congfun",
+    "bongo"
+   ]
+  },
+  {
+   "no": 20,
+   "start": 2849.2,
+   "genre": "house",
+   "bpm": 126.5,
+   "key": "Am",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "glidus",
+    "deepneck",
+    "dribe"
+   ],
+   "hats": [
+    "savant",
+    "motora"
+   ],
+   "perc": [
+    "bongo",
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 21,
+   "start": 2998.8,
+   "genre": "house",
+   "bpm": 126.0,
+   "key": "Am",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "horny",
+    "glidus",
+    "deepneck"
+   ],
+   "hats": [
+    "clapse",
+    "tulip"
+   ],
+   "perc": [
+    "congfun",
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 22,
+   "start": 3162.5,
+   "genre": "house",
+   "bpm": 124.0,
+   "key": "A#m",
+   "drum": "kick",
+   "bass": "lektroc",
+   "harm": [
+    "glidus",
+    "tribaz",
+    "horny"
+   ],
+   "hats": [
+    "tulip"
+   ],
+   "perc": [
+    "congfun",
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 23,
+   "start": 3319.0,
+   "genre": "house",
+   "bpm": 124.0,
+   "key": "F#m",
+   "drum": "kick",
+   "bass": "veros",
+   "harm": [
+    "lektroc",
+    "deepneck",
+    "moody"
+   ],
+   "hats": [
+    "motora",
+    "savant"
+   ],
+   "perc": [
+    "teknoroll",
+    "congfun"
+   ]
+  },
+  {
+   "no": 24,
+   "start": 3489.4,
+   "genre": "house",
+   "bpm": 124.5,
+   "key": "Dm",
+   "drum": "kick",
+   "bass": "deepneck",
+   "harm": [
+    "lektroc",
+    "moody",
+    "glidus"
+   ],
+   "hats": [
+    "clapse"
+   ],
+   "perc": [
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 25,
+   "start": 3649.4,
+   "genre": "house",
+   "bpm": 126.0,
+   "key": "Cm",
+   "drum": "kick",
+   "bass": "deepneck",
+   "harm": [
+    "dribe",
+    "lektroc",
+    "glidus"
+   ],
+   "hats": [
+    "savant",
+    "motora"
+   ],
+   "perc": [
+    "teknoroll",
+    "congfun"
+   ]
+  },
+  {
+   "no": 26,
+   "start": 3823.0,
+   "genre": "house",
+   "bpm": 126.5,
+   "key": "Am",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "deepneck",
+    "horny",
+    "dribe"
+   ],
+   "hats": [
+    "savant",
+    "clapse"
+   ],
+   "perc": [
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 27,
+   "start": 3997.6,
+   "genre": "ukg",
+   "bpm": 129.0,
+   "key": "Dm",
+   "drum": "u_sl1",
+   "bass": "u_bwob",
+   "harm": [
+    "glidus",
+    "horny",
+    "moody"
+   ],
+   "hats": [
+    "u_mixtop",
+    "u_st7"
+   ],
+   "perc": [
+    "u_buka",
+    "u_add"
+   ]
+  },
+  {
+   "no": 28,
+   "start": 4167.2,
+   "genre": "ukg",
+   "bpm": 130.5,
+   "key": "Cm",
+   "drum": "u_sl3",
+   "bass": "u_bsyn",
+   "harm": [
+    "u_pad",
+    "dribe",
+    "horny"
+   ],
+   "hats": [
+    "u_st1",
+    "u_stcr"
+   ],
+   "perc": [
+    "u_add"
+   ]
+  },
+  {
+   "no": 29,
+   "start": 4312.6,
+   "genre": "ukg",
+   "bpm": 133.0,
+   "key": "Gm",
+   "drum": "u_mixdr",
+   "bass": "u_bsyn",
+   "harm": [
+    "u_pad",
+    "horny",
+    "u_kms"
+   ],
+   "hats": [
+    "u_add",
+    "u_st7"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 30,
+   "start": 4473.5,
+   "genre": "ukg",
+   "bpm": 134.5,
+   "key": "Cm",
+   "drum": "u_mixdr",
+   "bass": "u_bwob",
+   "harm": [
+    "horny",
+    "u_mel",
+    "moody"
+   ],
+   "hats": [
+    "u_st5",
+    "u_stcr"
+   ],
+   "perc": [
+    "u_add"
+   ]
+  },
+  {
+   "no": 31,
+   "start": 4616.4,
+   "genre": "ukg",
+   "bpm": 137.0,
+   "key": "C#m",
+   "drum": "u_mixdr",
+   "bass": "u_bsyn",
+   "harm": [
+    "horny",
+    "u_kms",
+    "glidus"
+   ],
+   "hats": [
+    "u_brush",
+    "u_stcr"
+   ],
+   "perc": [
+    "u_add",
+    "u_brush"
+   ]
+  },
+  {
+   "no": 32,
+   "start": 4772.6,
+   "genre": "ukg",
+   "bpm": 138.5,
+   "key": "Cm",
+   "drum": "u_sl4",
+   "bass": "u_bwob",
+   "harm": [
+    "u_kms",
+    "horny",
+    "u_pad"
+   ],
+   "hats": [
+    "u_st2",
+    "u_st7"
+   ],
+   "perc": [
+    "u_add"
+   ]
+  },
+  {
+   "no": 33,
+   "start": 4920.0,
+   "genre": "ukg",
+   "bpm": 139.5,
+   "key": "G#m",
+   "drum": "u_mixdr",
+   "bass": "u_bsyn",
+   "harm": [
+    "horny",
+    "u_pad",
+    "dribe"
+   ],
+   "hats": [
+    "u_brush",
+    "u_stcr"
+   ],
+   "perc": [
+    "u_add",
+    "u_brush"
+   ]
+  },
+  {
+   "no": 34,
+   "start": 5066.3,
+   "genre": "ukg",
+   "bpm": 140.0,
+   "key": "C#m",
+   "drum": "u_sl3",
+   "bass": "u_bsyn",
+   "harm": [
+    "horny",
+    "dribe",
+    "u_pad"
+   ],
+   "hats": [
+    "u_st2",
+    "u_st4"
+   ],
+   "perc": [
+    "u_brush",
+    "u_add"
+   ]
+  },
+  {
+   "no": 35,
+   "start": 5224.1,
+   "genre": "ukg",
+   "bpm": 140.0,
+   "key": "F#m",
+   "drum": "u_sl4",
+   "bass": "u_bwob",
+   "harm": [
+    "u_mel",
+    "horny",
+    "glidus"
+   ],
+   "hats": [
+    "u_st7",
+    "u_st2"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 36,
+   "start": 5378.4,
+   "genre": "ukg",
+   "bpm": 138.5,
+   "key": "Am",
+   "drum": "u_sl4",
+   "bass": "tribaz",
+   "harm": [
+    "u_kms",
+    "moody",
+    "glidus"
+   ],
+   "hats": [
+    "u_st2",
+    "u_brush"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 37,
+   "start": 5523.8,
+   "genre": "ukg",
+   "bpm": 136.5,
+   "key": "Em",
+   "drum": "u_sl4",
+   "bass": "u_bwob",
+   "harm": [
+    "u_mel",
+    "horny",
+    "dribe"
+   ],
+   "hats": [
+    "u_stcr",
+    "u_st1"
+   ],
+   "perc": [
+    "u_brush",
+    "u_add"
+   ]
+  },
+  {
+   "no": 38,
+   "start": 5666.0,
+   "genre": "ukg",
+   "bpm": 135.0,
+   "key": "A#m",
+   "drum": "u_sl3",
+   "bass": "u_bsyn",
+   "harm": [
+    "glidus",
+    "u_kms",
+    "u_pad"
+   ],
+   "hats": [
+    "u_add",
+    "u_st1"
+   ],
+   "perc": [
+    "u_buka"
+   ]
+  },
+  {
+   "no": 39,
+   "start": 5825.9,
+   "genre": "ukg",
+   "bpm": 133.5,
+   "key": "A#m",
+   "drum": "u_nk",
+   "bass": "u_bsyn",
+   "harm": [
+    "dribe",
+    "u_mel",
+    "u_pad"
+   ],
+   "hats": [
+    "u_st3",
+    "u_st2"
+   ],
+   "perc": [
+    "u_buka",
+    "u_brush"
+   ]
+  },
+  {
+   "no": 40,
+   "start": 5991.1,
+   "genre": "ukg",
+   "bpm": 131.0,
+   "key": "D#m",
+   "drum": "u_sl1",
+   "bass": "u_bwob",
+   "harm": [
+    "u_pad",
+    "u_kms",
+    "dribe"
+   ],
+   "hats": [
+    "u_mixtop",
+    "u_st7"
+   ],
+   "perc": [
+    "u_brush"
+   ]
+  },
+  {
+   "no": 41,
+   "start": 6146.5,
+   "genre": "house",
+   "bpm": 128.5,
+   "key": "Gm",
+   "drum": "kick",
+   "bass": "u_bsyn",
+   "harm": [
+    "lektroc",
+    "horny",
+    "moody"
+   ],
+   "hats": [
+    "motora"
+   ],
+   "perc": [
+    "teknoroll",
+    "congfun"
+   ]
+  },
+  {
+   "no": 42,
+   "start": 6314.4,
+   "genre": "house",
+   "bpm": 127.0,
+   "key": "Am",
+   "drum": "kick",
+   "bass": "tribaz",
+   "harm": [
+    "dribe",
+    "glidus",
+    "horny"
+   ],
+   "hats": [
+    "clapse"
+   ],
+   "perc": [
+    "bongo"
+   ]
+  },
+  {
+   "no": 43,
+   "start": 6461.6,
+   "genre": "house",
+   "bpm": 125.5,
+   "key": "Em",
+   "drum": "kick",
+   "bass": "lektroc",
+   "harm": [
+    "horny",
+    "glidus",
+    "dribe"
+   ],
+   "hats": [
+    "motora",
+    "u_mixtop"
+   ],
+   "perc": [
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 44,
+   "start": 6629.7,
+   "genre": "house",
+   "bpm": 125.0,
+   "key": "A#m",
+   "drum": "kick",
+   "bass": "veros",
+   "harm": [
+    "dribe",
+    "horny",
+    "lektroc"
+   ],
+   "hats": [
+    "motora",
+    "tulip"
+   ],
+   "perc": [
+    "congfun"
+   ]
+  },
+  {
+   "no": 45,
+   "start": 6806.3,
+   "genre": "house",
+   "bpm": 124.0,
+   "key": "Gm",
+   "drum": "kick",
+   "bass": "lektroc",
+   "harm": [
+    "deepneck",
+    "horny",
+    "dribe"
+   ],
+   "hats": [
+    "motora",
+    "tulip"
+   ],
+   "perc": [
+    "bongo",
+    "teknoroll"
+   ]
+  },
+  {
+   "no": 46,
+   "start": 6959.0,
+   "genre": "house",
+   "bpm": 124.0,
+   "key": "Cm",
+   "drum": "kick",
+   "bass": "deepneck",
+   "harm": [
+    "glidus",
+    "lektroc",
+    "moody"
+   ],
+   "hats": [
+    "tulip"
+   ],
+   "perc": [
+    "teknoroll",
+    "congfun"
+   ]
+  },
+  {
+   "no": 47,
+   "start": 7113.9,
+   "genre": "house",
+   "bpm": 125.0,
+   "key": "F#m",
+   "drum": "kick",
+   "bass": "lektroc",
+   "harm": [
+    "moody",
+    "tribaz",
+    "dribe"
+   ],
+   "hats": [
+    "clapse",
+    "u_st7"
+   ],
+   "perc": [
+    "teknoroll",
+    "congfun"
+   ]
+  }
+ ]
+}
