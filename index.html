@@ -5029,7 +5029,7 @@ function buildFloor(fid){
   var STU={mats:{},anim:[],total:null,left:45,cellsLeft:0,made:0,edges:null,shared:{}};
   D.studioAnim=STU.anim;
   STU.mk=[];STU.dk=[];
-  function stuOffNow(){var d=new Date(),h=d.getHours()+d.getMinutes()/60;return h>=MUSEUM_CLOSE-0.5||h<MUSEUM_OPEN;}
+  function stuOffNow(){var d=new Date(),h=d.getHours()+d.getMinutes()/60;if(djWin().on)return false;return h>=MUSEUM_CLOSE-0.5||h<MUSEUM_OPEN;}
   D.studioApply=function(){var off=stuOffNow();D.studioOffNow=off;STU.mk.forEach(function(m){m.visible=!off;});STU.dk.forEach(function(m){m.visible=off;});};
   function sm(c){return STU.mats[c]||(STU.mats[c]=new T.MeshToonMaterial({color:c,gradientMap:grad}));}
   function sbx(grp,w,h,d,x,y,z,c,hull){var geo=new T.BoxGeometry(w,h,d),m=new T.Mesh(geo,sm(c));m.position.set(x,y+h/2,z);grp.add(m);if(hull){var hm=new T.Mesh(geo,hullMat);hm.scale.setScalar(1.06);hm.raycast=function(){};m.add(hm);}return m;}
@@ -7294,10 +7294,10 @@ function closingStart(){
 setInterval(function(){
   try{
     var d=new Date(),h=d.getHours()+d.getMinutes()/60,inM=(typeof world!=='undefined')&&world&&world.mode==='museum';
-    var win=h>=MUSEUM_CLOSE-10/60&&h<MUSEUM_CLOSE;
+    var win=h>=MUSEUM_CLOSE-10/60&&h<MUSEUM_CLOSE&&!djWin().on;
     if(inM&&win&&bgmReady()&&dsEnsure()){if(!__cl.on){closingStart();say('まもなく へいかん です。「ほたるの ひかり」が ながれています',5,'think');}}
     else if(__cl.on)closingStop();
-    if(inM&&h>=MUSEUM_CLOSE-0.5&&h<MUSEUM_CLOSE-0.4&&!__cl.ann30){__cl.ann30=true;say('へいかん 30ぷんまえ。じょうせつてんしつの あかりが きえました',5,'think');}
+    if(inM&&!djWin().on&&h>=MUSEUM_CLOSE-0.5&&h<MUSEUM_CLOSE-0.4&&!__cl.ann30){__cl.ann30=true;say('へいかん 30ぷんまえ。じょうせつてんしつの あかりが きえました',5,'think');}
     if(h<MUSEUM_CLOSE-0.5)__cl.ann30=false;
   }catch(e){}
 },1000);
